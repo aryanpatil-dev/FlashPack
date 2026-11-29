@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/500.css";
+@import "@fontsource/figtree/600.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+:root,
+html.dark {
+  --fp-canvas: #0b0d11;
+  --fp-surface: #12151c;
+  --fp-elevated: #181c25;
+  --fp-inset: #0e1016;
+  --fp-border: #232936;
+  --fp-border-strong: #2f3849;
+  --fp-text: #f3f5f8;
+  --fp-text-secondary: #9aa5b5;
+  --fp-text-muted: #788498;
+  --fp-primary: #3b82f6;
+  --fp-primary-hover: #2563eb;
+  --fp-primary-soft: rgba(59, 130, 246, 0.14);
+  --fp-success: #10b981;
+  --fp-success-soft: rgba(16, 185, 129, 0.13);
+  --fp-warning: #f59e0b;
+  --fp-warning-soft: rgba(245, 158, 11, 0.14);
+  --fp-danger: #ef4444;
+  --fp-danger-soft: rgba(239, 68, 68, 0.13);
+  color-scheme: dark;
+}
+
+html.light {
+  --fp-canvas: #f5f7fa;
+  --fp-surface: #ffffff;
+  --fp-elevated: #eef1f6;
+  --fp-inset: #f0f3f7;
+  --fp-border: #dce1ea;
+  --fp-border-strong: #c4ccda;
+  --fp-text: #111827;
+  --fp-text-secondary: #4b5563;
+  --fp-text-muted: #6b7280;
+  --fp-primary: #2563eb;
+  --fp-primary-hover: #1d4ed8;
+  --fp-primary-soft: rgba(37, 99, 235, 0.1);
+  --fp-success: #059669;
+  --fp-success-soft: rgba(5, 150, 105, 0.1);
+  --fp-warning: #d97706;
+  --fp-warning-soft: rgba(217, 119, 6, 0.11);
+  --fp-danger: #dc2626;
+  --fp-danger-soft: rgba(220, 38, 38, 0.1);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--fp-canvas);
+  color: var(--fp-text);
+  font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--fp-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

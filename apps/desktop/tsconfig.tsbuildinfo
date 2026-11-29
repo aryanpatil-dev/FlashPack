@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/benchmarkview.tsx","./src/components/brandmark.tsx","./src/components/createarchiveview.tsx","./src/components/extractinspectview.tsx","./src/components/operationbanner.tsx","./src/components/workspaceview.tsx","./src/lib/formatters.ts","./src/lib/tauribridge.ts","./src/types/flashpack.ts"],"version":"5.9.3"}

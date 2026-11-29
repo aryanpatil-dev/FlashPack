@@ -1,0 +1,24 @@
+[package]
+name = "flashpack-desktop"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "flashpack_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+flashpack-benchmark = { path = "../../../crates/flashpack-benchmark" }
+flashpack-core = { path = "../../../crates/flashpack-core" }
+flashpack-native = { path = "../../../crates/flashpack-native" }
+flashpack-zip = { path = "../../../crates/flashpack-zip" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tokio.workspace = true
+uuid.workspace = true

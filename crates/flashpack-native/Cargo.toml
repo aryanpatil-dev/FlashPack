@@ -1,0 +1,16 @@
+[package]
+name = "flashpack-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+blake3.workspace = true
+flashpack-core = { path = "../flashpack-core" }
+flashpack-extract = { path = "../flashpack-extract" }
+flashpack-integrity = { path = "../flashpack-integrity" }
+rayon.workspace = true
+zstd.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

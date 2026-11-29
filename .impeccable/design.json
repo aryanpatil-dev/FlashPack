@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T11:22:00Z",
+  "title": "Design System: FlashPack",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Electric Cobalt",
+        "canonical": "#3b82f6",
+        "tonalRamp": ["#172554", "#1e3a8a", "#1d4ed8", "#2563eb", "#3b82f6", "#60a5fa", "#93c5fd", "#dbeafe"]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Obsidian Canvas",
+        "canonical": "#0b0d11",
+        "tonalRamp": ["#0b0d11", "#12151c", "#181c25", "#232936", "#384152", "#647084", "#9aa5b5", "#f3f5f8"]
+      }
+    },
+    "typographyMeta": {
+      "headline": { "displayName": "Headline", "purpose": "Active view header." },
+      "title": { "displayName": "Title", "purpose": "Panel titles and dropzone headings." },
+      "body": { "displayName": "Body", "purpose": "Descriptions, controls, and summaries." },
+      "label": { "displayName": "Label", "purpose": "Form labels, badges, and column headers." },
+      "mono": { "displayName": "Mono Data", "purpose": "Tabular sizes, ratios, digests, and MiB/s readouts." }
+    },
+    "shadows": [
+      { "name": "modal-ambient", "value": "0 12px 32px rgba(0,0,0,0.45)", "purpose": "Elevated dialogs only." }
+    ],
+    "motion": [
+      { "name": "ease-control", "value": "cubic-bezier(0.2, 0.8, 0.2, 1)", "purpose": "150ms tactile button, tab, and progress feedback." }
+    ],
+    "breakpoints": [
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary archive action trigger.",
+      "html": "<button class=\"ds-btn-primary\">Create FPK Archive</button>",
+      "css": ".ds-btn-primary { background: #3b82f6; color: #ffffff; height: 36px; padding: 0 16px; border: none; border-radius: 8px; font-weight: 600; font-size: 13px; cursor: pointer; transition: background 0.15s ease, transform 0.1s ease; } .ds-btn-primary:hover { background: #2563eb; } .ds-btn-primary:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting action trigger such as Add Files or Browse.",
+      "html": "<button class=\"ds-btn-secondary\">Open Archive</button>",
+      "css": ".ds-btn-secondary { background: #181c25; color: #f3f5f8; height: 36px; padding: 0 14px; border: 1px solid #2f3849; border-radius: 8px; font-weight: 500; font-size: 13px; cursor: pointer; transition: border-color 0.15s ease; } .ds-btn-secondary:hover { border-color: #3b82f6; }"
+    },
+    {
+      "name": "Inset Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Path or filter input field.",
+      "html": "<input class=\"ds-input-path\" value=\"D:\\\\Projects\\\\release.fpk\" />",
+      "css": ".ds-input-path { background: #0e1016; color: #f3f5f8; height: 36px; padding: 0 12px; border: 1px solid #232936; border-radius: 8px; font-size: 12px; font-family: ui-monospace, monospace; } .ds-input-path:focus { outline: none; border-color: #3b82f6; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Precision Archival Workbench",
+    "overview": "FlashPack is built for developers and power users working in native desktop contexts alongside terminals, editors, and file managers. Surfaces are flat and separated by crisp 1px hairlines and subtle tonal elevation rather than heavy shadows or glass decoration.",
+    "keyCharacteristics": [
+      "Tonal slate layering with 1px structural borders",
+      "Perimeter navigation rail",
+      "Single Electric Cobalt (#3b82f6) primary accent",
+      "Strict semantic status colors",
+      "Zero fabricated progress or telemetry"
+    ],
+    "rules": [
+      { "name": "The One-Accent Rule", "body": "Electric Cobalt (#3b82f6) is reserved exclusively for primary commitments, active navigation, and live transfer progress.", "section": "colors" },
+      { "name": "The Flat-Bench Rule", "body": "Cards and panels sit flush on the workspace floor with 1px borders; depth changes only on interactive hover, drag-over target activation, or modal overlays.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do show real backend progress and disable conflicting controls during active operations.",
+      "Do use tabular-nums monospace for all byte sizes, compression ratios, hashes, and MiB/s readouts.",
+      "Do keep overwrite and safety policies explicit and human-readable."
+    ],
+    "donts": [
+      "Don't invent fake progress percentages, fake customer logos, or unmeasured benchmark numbers.",
+      "Don't nest cards inside cards; use 1px section dividers or subtle inset wells instead.",
+      "Don't put archive parsing, compression, or path validation logic in React."
+    ]
+  }
+}
